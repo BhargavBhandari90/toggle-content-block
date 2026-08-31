@@ -1,0 +1,27 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/post.php?post=6&action=edit",
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "toggle-content-block"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "resetData"
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/BhargavBhandari90/toggle-content-block/refs/heads/main/_playground/export.xml"
+      }
+    }
+  ]
+}
